@@ -64,7 +64,7 @@ Data Structures & Algorithms • Object-Oriented Programming • DBMS • Operat
 
 ## 💼 Professional Experience
 
-### ABC Fitness — Intern
+### ABC Fitness — Software Engineer AI Apprentice
 
 **June 2026 – September 2026**
 
