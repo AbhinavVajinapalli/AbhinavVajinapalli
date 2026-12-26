@@ -1,184 +1,221 @@
-# Hi 👋 I'm Abhinav Vajinapalli
+
+# Hi 👋, I'm Abhinav Vajinapalli
 
 <div align="center">
 
-### Software Developer • AI Enthusiast • Problem Solver
+### Aspiring AI Engineer | Software Engineering | Building Intelligent Systems
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Software+Developer;Full+Stack+Developer;Building+Scalable+Applications;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Software+Engineering+Enthusiast;Building+Intelligent+Systems;Developing+Scalable+Applications;Learn+Deeply.+Build+Boldly." alt="Typing Animation" />
 
 </div>
 
-</p>
+## 💫 About Me
 
+I'm an aspiring **AI Engineer** with a strong interest in **Software Engineering**, passionate about building intelligent, scalable, and reliable systems that address real-world challenges.
 
-# 💫 About Me
+- 🎓 B.Tech in Computer Science — **SR University**
+- 🎓 BS in Data Science & Applications — **IIT Madras**
+- 💼 Industry and research experience at **ABC Fitness** and **iHub-Data, IIIT Hyderabad**
+- 💡 Interested in bridging the gap between AI research and production-ready software solutions.
+- 🌱 Continuously exploring emerging technologies and strengthening my engineering fundamentals.
+- 🤝 Open to internship and full-time opportunities in AI/ML and Software Engineering.
 
-🎓 B.Tech CSE Student at **SR University**
-🎓 BS in Data Science & Applications at **IIT Madras**
+---
 
-💡 Interested in:
+## 🛠️ Technical Skills
 
-* Software Development
-* AI & Machine Learning
-* Full Stack Development
-
-* System Design
-* Problem Solving
-
-🚀 I enjoy building scalable applications, exploring modern technologies, and solving real-world problems through software and AI.
-
-
-# 🛠️ Tech Stack
-
-## 👨‍💻 Languages
+### Programming & Web Technologies
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,java,html,css" />
 </p>
 
----
+### Artificial Intelligence & Machine Learning
 
-## 🌐 Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
+</p>
+
+Machine Learning • Deep Learning • Generative AI • Computer Vision • LLMs • AI Agents • Transformers
+
+### Full-Stack Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind" />
 </p>
 
----
+REST APIs • Authentication • Backend Development • Responsive Web Development
 
-## 🤖 AI / Data Science
+### Data Science & Analytics
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
+NumPy • Pandas • Scikit-learn • Google BigQuery • Data Preprocessing • Model Evaluation
 
-Machine Learning • Data Science • Generative AI • Deep Learning
-
-
-## ⚙️ Tools & Platforms
+### Cloud & Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,vscode,vercel" />
 </p>
 
-BigQuery • OpenCV • NumPy • Pandas • Scikit-learn
+### Computer Science Fundamentals
+
+Data Structures & Algorithms • Object-Oriented Programming • DBMS • Operating Systems • Computer Networks • System Design
 
 ---
 
-# 🚀 Projects
+## 💼 Professional Experience
 
-## 🚗 Real-Time Vehicle Detection & Overtaking Safety System
+### ABC Fitness — Intern
 
-* Built a real-time vehicle detection and overtaking analysis system.
-* Achieved:
+**June 2026 – September 2026**
 
-  * 📈 mAP@0.5 → **0.818**
-  * 🎯 F1-score → **0.930**
-* Developed modules for:
+- Worked on **Incident Intelligence**, an AI-enabled incident triage application that analyses evidence to identify responsible teams.
+- Gained hands-on experience in enterprise software development and AI integration.
+- Contributed to the development of practical AI-enabled software solutions.
 
-  * Distance Estimation
-  * Overtaking Angle Prediction
-  * Safety Classification
-* Optimized GPU inference for real-time performance.
+### iHub-Data, IIIT Hyderabad — Computer Vision Research Intern
 
-### 🛠️ Tech Used
+**May 2025 – August 2025**
 
-`YOLOv8` `PyTorch` `OpenCV` `NumPy`
-
-🔗 [GitHub Repo](https://github.com/AbhinavVajinapalli/Real-Time-Vehicle-Detection-and-Overtaking-Safety-System.git)
+- Developed end-to-end computer vision pipelines for image and video-based applications.
+- Worked on data annotation, model development, inference optimization, and deployment.
+- Evaluated deep learning models using mAP, precision, recall, F1-score, and confusion matrices.
 
 ---
 
-## ✍️ Blogify – Blogging & Content Platform
+## 🚀 Projects
 
-* Developed a scalable blogging platform with authentication and blog management features.
-* Implemented:
+### PraOjas — Multimodal Transformer for Early Sepsis & Mortality Prediction
 
-  * JWT Authentication
-  * Google OAuth
-  * Likes & Comments
-  * Search & Pagination
-* Designed responsive frontend and backend APIs.
+A multimodal, self-supervised learning framework combining structured ICU time-series data and unstructured clinical text for early sepsis and mortality prediction.
 
-### 🛠️ Tech Used
+- Integrated ClinicalBERT with temporal encoders using multimodal fusion.
+- Evaluated multiple model architectures through 5-fold cross-validation.
+- Demonstrated statistically significant improvements over single-modality baselines.
+- Incorporated fairness, explainability, and model calibration.
 
-`React` `Node.js` `Express` `MongoDB`
+| Evaluation Metric | Result |
+|---|---:|
+| Sepsis AUROC | 0.7991 |
+| Mortality AUROC | 0.8188 |
+| Sepsis AUROC improvement over temporal baseline | 6.79% |
+| Mortality AUROC improvement over temporal baseline | 5.20% |
+| Statistical Significance (p-value) | 0.00267 |
 
-🔗 [GitHub Repo](https://github.com/AbhinavVajinapalli/Blogify.git) • [Live Demo](https://blogify-inky-pi.vercel.app/)
+**Tech Stack:** `Python` `PyTorch` `Transformers` `ClinicalBERT` `BigQuery` `MIMIC-IV`
 
----
-
-## 🏥 Multimodal Transformer for Early Sepsis & Mortality Prediction
-
-* Built a multimodal AI system integrating clinical text and time-series ICU data.
-* Compared multiple approaches including:
-
-  * Text-only models
-  * Temporal-only models
-  * Ensemble methods
-* Achieved strong AUROC performance on sepsis and mortality prediction tasks.
-
-### 🛠️ Tech Used
-
-`Python` `Transformers` `PyTorch` `BigQuery`
+[GitHub Repository](https://github.com/AbhinavVajinapalli/PraOjas-SSLTransformer-for-Sepsis-and-Mortatlity-Prediction)
 
 ---
 
-# 💼 Experience
+### Blogify — Full-Stack Blogging Platform
 
-## 🔬 Research Intern — iHub-Data, IIIT Hyderabad
+A scalable blogging platform that enables users to create, manage, discover, and engage with content.
 
-📅 May 2025 – Aug 2025
+- JWT authentication and Google OAuth.
+- Blog management with CRUD operations.
+- User engagement through likes and comments.
+- Search, pagination, and responsive interface.
+- RESTful backend APIs.
 
-* Worked on AI-based research projects and model evaluation.
-* Built and analyzed deep learning pipelines for image and video-based tasks.
-* Evaluated models using mAP, precision, recall, and confusion matrices.
+**Tech Stack:** `React` `Node.js` `Express.js` `MongoDB` `JWT` `Google OAuth`
 
----
-
-# 🏆 Leadership & Achievements
-
-* 🌟 Vice Chair — International Student Affairs and Network Club
-* 🏅 Participated in hackathons and technical competitions
-* 👥 Led collaborative student initiatives and technical events
+[GitHub Repository](https://github.com/AbhinavVajinapalli/Blogify) · [Live Demo](https://blogify-inky-pi.vercel.app/)
 
 ---
 
-# 📜 Certifications
+### PraOjas AI Agent
 
-* 🎓 AI & ML Specialization — IIIT Hyderabad
-* ☁️ AWS Academy Graduate — Cloud Foundations
-* 🤖 Artificial Intelligence Fundamentals — IBM SkillsBuild
-
----
-
+<!-- Add the project description, key features, technology stack,
+     and repository or live demo link here. -->
 
 ---
 
-# 🌱 Currently Learning
+### Real-Time Vehicle Detection & Overtaking Safety System
 
-* Scalable System Design
-* Agentic AI Systems
-* Advanced Backend Development
-* Large Language Models
-* Cloud & Deployment Technologies
+A computer vision system for real-time vehicle detection, distance estimation, and overtaking safety assessment.
+
+- Developed dual detection pipelines using YOLOv8n and ResNet-50 FPN.
+- Integrated geometric modeling for distance and overtaking angle estimation.
+- Implemented vehicle classification and driving safety analysis.
+
+| Evaluation Metric | Result |
+|---|---:|
+| mAP@0.5 | 0.818 |
+| F1-score | 0.930 |
+| Recall | 0.953 |
+| Distance Mean Error | 2.81 m |
+| Overtaking Angle Mean Error | 1.62° |
+
+**Tech Stack:** `Python` `YOLOv8` `PyTorch` `OpenCV` `NumPy`
+
+[GitHub Repository](https://github.com/AbhinavVajinapalli/Real-Time-Vehicle-Detection-and-Overtaking-Safety-System)
 
 ---
 
-# 📫 Contact Information
+## 🏆 Leadership & Achievements
 
-<div align="left">
+- **Vice Chair** — International Student Affairs and Network Club
+- Participated in hackathons and technical competitions.
+- Led collaborative student initiatives and technical events.
 
-📧 Email: **[abhinav.vajinapalli@gmail.com](mailto:abhinav.vajinapalli@gmail.com)**
+---
 
-🔗 LinkedIn: **http://www.linkedin.com/in/abhinav-vajinapalli**
+## 📜 Certifications
 
-🌐 Portfolio: **https://abhinavvajinapalli.github.io/Portfolio/**
+- **AI & ML Specialization** — IIIT Hyderabad
+- **AWS Academy Graduate – Cloud Foundations** — AWS Academy
+- **Artificial Intelligence Fundamentals** — IBM SkillsBuild
 
+---
 
-</div>
+## 🌱 Currently Exploring
+
+- Agentic AI Systems
+- Large Language Models & Retrieval-Augmented Generation (RAG)
+- Scalable System Design
+- Advanced Backend Development
+- Cloud & Deployment Technologies
+
+---
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-### ✨ “Code. Learn. Build. Improve. Repeat.”
+<img src="https://github-readme-stats.vercel.app/api?username=AbhinavVajinapalli&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhinavVajinapalli&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=AbhinavVajinapalli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📫 Connect with Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/abhinav-vajinapalli">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:abhinav.vajinapalli@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<a href="https://abhinavvajinapalli.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### Learn Deeply. Build Boldly.
+
+*Building intelligent systems through AI and Software Engineering.*
 
 </div>
