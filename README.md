@@ -123,10 +123,20 @@ A scalable blogging platform that enables users to create, manage, discover, and
 
 ---
 
-### PraOjas AI Agent
+### PraOjas AI — Multi-Agent Clinical Decision Support System
 
-<!-- Add the project description, key features, technology stack,
-     and repository or live demo link here. -->
+A multi-agent AI system designed to assist ICU clinicians with early sepsis and mortality risk prediction, explainable clinical insights, and evidence-based decision-making.
+
+- Developed a multi-agent architecture for specialized clinical reasoning.
+- Integrated patient vitals, laboratory results, and clinical notes.
+- Incorporated Model Context Protocol (MCP) for AI agent integration.
+- Generated explainable risk assessments and clinical recommendations.
+- Integrated AI capabilities into a full-stack healthcare application.
+- Developed as part of the Google & Kaggle AI Agents Intensive Capstone.
+
+**Tech Stack:** `Python` `Multi-Agent Systems` `MCP` `LLMs` `Clinical NLP` `React` `Node.js` `Express.js` `MongoDB`
+
+[GitHub Repository](https://lnkd.in/dprtjZjM) · [Kaggle Project](https://lnkd.in/dmBRnyzi)
 
 ---
 
@@ -182,11 +192,21 @@ A computer vision system for real-time vehicle detection, distance estimation, a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbhinavVajinapalli&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbhinavVajinapalli&theme=tokyonight" alt="GitHub Statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbhinavVajinapalli&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbhinavVajinapalli&theme=tokyonight" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com?user=AbhinavVajinapalli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbhinavVajinapalli&theme=tokyonight" alt="GitHub Contribution Activity" />
+
+</div>
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=AbhinavVajinapalli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -214,7 +234,7 @@ A computer vision system for real-time vehicle detection, distance estimation, a
 
 <div align="center">
 
-### Learn Deeply. Build Boldly.
+### Learn Deeply. Build Boldly. Keep Evolving
 
 *Building intelligent systems through AI and Software Engineering.*
 
